@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/pdl-hrmsservices-api
   pullPolicy: Always
-  digest: "sha256:b6034a3528029dedf7c75ece5022e99e4d3ea36ff0e58f00b999f4b662a8a2ca"
+  digest: "sha256:3dc80013b20ac2d349ef0d1e5291817645abc6fe5490da9a3320bb6db3ff47f0"
   tag: ""
 
 imagePullSecrets:
