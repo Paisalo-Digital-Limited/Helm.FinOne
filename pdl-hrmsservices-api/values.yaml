@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/pdl-hrmsservices-api
   pullPolicy: Always
-  digest: "sha256:85f1b0a5a5fd7be98897e81c08ac1782909d6804bf2b1f120fa6fff57568104d"
+  digest: "sha256:b6034a3528029dedf7c75ece5022e99e4d3ea36ff0e58f00b999f4b662a8a2ca"
   tag: ""
 
 imagePullSecrets:
@@ -46,7 +46,7 @@ env:
   Credntials__dbName: "pdlerp_prod"
   Credntials__username: "paisalo_production"
   Credntials__password: "PaisaloProduction2026#!"
-
+  
   #SMTP Config
   mailconfiguration__userid: "paisalo.icewarpcloud.in"
   mailconfiguration__port: "465"

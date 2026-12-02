@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/pdl-rcpostingfirst-api
   pullPolicy: IfNotPresent
-  digest: "sha256:3e3fab7061093af86997ea4f4fe3de1955a1733006b10b1b539904537aad8568"
+  digest: "sha256:b4198da7acf330a276e0353e5d12608e96686d141b669823add5d85dc813464f"
   tag: ""
 
 imagePullSecrets:
