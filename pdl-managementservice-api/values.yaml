@@ -56,6 +56,7 @@ env:
   NetworkPath: "\\\\124.123.16.234\\Data"
   NewBaseUrl: "https://predemoapi.paisalo.in:2383/Data"
   NewBaseUrl2: "https://predemoapi.paisalo.in:2383"
+  NewUIBaseUrl: "https://finone.paisalo.in/erp/"
 
   # Enable Swagger UI behind Kong (https://api.paisalo.net/PDLManagement/swagger/index.html)
   Swagger__Enabled: "true"
