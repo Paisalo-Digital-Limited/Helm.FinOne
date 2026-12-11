@@ -1,0 +1,68 @@
+image:
+  repository: ghcr.io/paisalo-digital-limited/npa-class-scheduler-10dot3
+  pullPolicy: Always
+  digest: "sha256:00f5e68776a34a5479b534977be20f54dda75da38c4bd13a4ecefa8ad0a193b6"
+  tag: ""
+
+imagePullSecrets:
+  - name: nbfc-ghcr-secret
+
+nameOverride: ""
+fullnameOverride: "npa-class-scheduler-10dot3"
+
+serviceAccount:
+  create: true
+  automount: true
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+
+podSecurityContext: {}
+
+securityContext: {}
+
+# 02:00 every day, India Standard Time.
+schedule: "0 2 * * *"
+timeZone: Asia/Kolkata
+concurrencyPolicy: Forbid
+successfulJobsHistoryLimit: 3
+failedJobsHistoryLimit: 3
+startingDeadlineSeconds: 3600
+backoffLimit: 1
+activeDeadlineSeconds: 7200
+ttlSecondsAfterFinished: 86400
+restartPolicy: Never
+
+env:
+  TZ: "Asia/Kolkata"
+  # SQL Server SBIPDLCOL (Microsoft.Data.SqlClient). Same server the other production services use for PaisaloConnection.
+  # The image does not contain appsettings.json; the job reads these variables.
+  NPA_DB: "Data Source=192.168.10.3;Initial Catalog=SBIPDLCOL;User Id=sa;password=hariramteli;Trusted_Connection=False;MultipleActiveResultSets=True;Encrypt=false;Connect Timeout=30"
+  SMTP_HOST: "paisalo.icewarpcloud.in"
+  SMTP_PORT: "465"
+  SMTP_SSL: "true"
+  SMTP_FROM_NAME: "Paisalo Digital Limited"
+  SMTP_FROM: "noreply1@paisalo.in"
+  SMTP_USERNAME: "noreply1@paisalo.in"
+  SMTP_PASSWORD: "Norep@34$w&"
+  MAIL_TO: "ml1@paisalo.in"
+  MAIL_CC: ""
+  MAIL_BCC: ""
+
+extraEnv: []
+
+resources:
+  limits:
+    cpu: "1"
+    memory: 2Gi
+  requests:
+    cpu: 500m
+    memory: 1Gi
+
+nodeSelector: {}
+
+tolerations: []
+
+affinity: {}

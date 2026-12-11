@@ -1,0 +1,6 @@
+apiVersion: v2
+name: pdl-npa-class-scheduler
+description: Helm chart for the NPA class scheduler CronJob on Production GKE
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

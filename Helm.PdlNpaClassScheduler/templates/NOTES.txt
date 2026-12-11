@@ -1,0 +1,15 @@
+NPA class scheduler installed.
+
+CronJob:
+  {{ include "pdl-npa-class-scheduler.fullname" . }}
+Schedule:
+  {{ .Values.schedule }} ({{ .Values.timeZone }})
+
+Check the schedule:
+  kubectl get cronjob {{ include "pdl-npa-class-scheduler.fullname" . }} --namespace {{ .Release.Namespace }}
+
+Run it once now:
+  kubectl create job --from=cronjob/{{ include "pdl-npa-class-scheduler.fullname" . }} {{ include "pdl-npa-class-scheduler.fullname" . }}-manual --namespace {{ .Release.Namespace }}
+
+Follow that run:
+  kubectl logs --namespace {{ .Release.Namespace }} job/{{ include "pdl-npa-class-scheduler.fullname" . }}-manual -f
