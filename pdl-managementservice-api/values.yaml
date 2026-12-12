@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/pdl-managementservice-api
   pullPolicy: IfNotPresent
-  digest: "sha256:c01e36b327749b2aefcb793f9254d9aa766929285c4eebcc49f056d97189489b"
+  digest: "sha256:408a3465075be70c72b1291f492e80c1680dd8bad03b4d082a7299c4876eb32b"
   tag: ""
 
 imagePullSecrets:
