@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/react-erp-ui-2025
   pullPolicy: Always
-  digest: "sha256:0727b42178130bfd26e3c85af1ae7d2c8cdc553ecb7dd7878fd37f970559480e"
+  digest: "sha256:7912d515fba685db4f3bbbf65653c2892c11cf62f74e3888af7aefa237f7772a"
   tag: ""
 
 imagePullSecrets:
