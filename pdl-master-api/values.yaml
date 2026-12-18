@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: ghcr.io/paisalo-digital-limited/pdl-master-api
   pullPolicy: IfNotPresent
-  digest: "sha256:fc745581b2f09f52a689951aedca12630d3981e4a88e6d068afbc70e5a3abce5"
+  digest: "sha256:926040a94d5d898dece0035b0c0325f9390c9421f171a4d07ad3fe6ec4460908"
   tag: ""
 
 imagePullSecrets:
@@ -44,8 +44,8 @@ env:
   Credntials__HostIp: "10.247.161.3"
   Credntials__Port: "5432"
   Credntials__dbName: "pdlerp_prod"
-  DB_User: "paisalo_production"
-  DB_Password: "PaisaloProduction2026#!"
+  Credntials__DB_User: "paisalo_production"
+  Credntials__DB_Password: "PaisaloProduction2026#!"
   
   # Enable Swagger UI behind Kong (https://api.paisalo.net/master/swagger/index.html)
   Swagger__Enabled: "true"
